@@ -1,0 +1,15 @@
+age = int(input("Enter your age: "))
+if age < 10:
+    print("You are a:child.")
+    
+elif age < 16:
+    print("You are a:teenager.You are not allowed to vote.")
+elif age < 18:
+    print("You are a:teenager.You are allowed to vote.")
+elif age >= 18 and age <30:
+    print("You are an:adult.You are allowed to vote.")
+elif age >= 30 and age <=69:
+    print("You are a:middle-aged adult.You are allowed to vote.")
+elif age >=70:
+    print("You are a:senior citizen.You are allowed to vote.")
+    
